@@ -17,3 +17,5 @@ Now for our Part List
 * SKU: 19091 https://www.waveshare.com/pcie-to-m.2-a.htm
 * SKU: 9467 https://www.waveshare.com/sensors-pack.htm
 * SKU: 10042 https://www.waveshare.com/arpi600.htm
+
+[Lessons](https://github.com/Light-Wizzard/Remote-Sensors/wiki/Lessons)
