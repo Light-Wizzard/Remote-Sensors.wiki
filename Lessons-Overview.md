@@ -26,3 +26,27 @@ The Wiki for the Cellular SIM-7500G-H is here https://www.waveshare.com/wiki/SIM
 ![sim7600g-h](https://github.com/Light-Wizzard/Remote-Sensors/blob/main/images/sim7600g-h-4g-hat-7_4.jpeg)
 
 This is our gateway to the Internet, Email, SMS, Voice, and more, plus with have a dedicated Internet cable using the PoE cable, which also gives us Power over the internet cable.
+
+
+## Pi versus Nvidia
+You need a reason to want to use Nvidia over Pi, those reasons are simple, speed and AI software, they both will do a job, so we must look at what jobs would require an Nvidia, and they are only limited to our Imagination, but let us talk about what uses less power, and still gets the job done in time, so in short, Nvidia is when you need it, and Pi is for when you do not, and for our Sensors, we do not, so I will come up with a Sensor pack that will, it will use Nvidia to catalog and track all objects in its view and record them, and I can do this on the Pi but will show you hardware really does matter, and you will not want to go back to Pi, but the first program you write, you will love the days of Pi.
+
+## Programming Languages
+I will only use C, C++, and Javascript that looks like C, so if you know Javascript or Java, C or C++ is not a problem and for the most part work the other way around as well, since they are all based on C, and I will only use Qt QML, C++, and Javascript.
+
+There is programming done on the MCU / Arm boards https://www.waveshare.com/product/mcu-tools/core-boards-compact-boards/stm32-core.htm and I am starting to sound like a Waveshare sponsor, but they really do have the best products that work together in an industrial application, so I am going to share this knowledge with you, so you can build your own Remote Sensor, so keep in mind all these platforms have their own language, most use Javascript or C structure, but not all.
+
+## Animation
+I like to use [Blender](https://github.com/blender) and [Unreal-Engine](https://github.com/Light-Wizzard/UnrealEngine) to make animations, and [KiCad](https://github.com/KiCad) for Electronic Schematics, so I will teach all 3.
+
+I will use Blender where it shines and do the same for Unreal-Engine and KiCad, and publish all the files at this repository, so you can download the models, and know how to use them to convert for your own project.
+
+## Licenses
+I am unlicensed, you can add any you like, that is what unlicensed means, it is a lack of any being applied to it to begin with, that makes them different.
+
+All images and documentation I get are from Waveshare and their licenses apply to all their stuff, I have no affiliation with them other than as a loyal customer and only known to them as asking too many questions.
+
+## Work in Progress
+This is a work in progress, I have parts in my shopping cart, and have plans to buy them, then the fun begins, I have something to work on, and a case will be the first thing, and like a sells pitch, Waveshare has many cases, so I will not be building any, and only buying off the shelf stuff that just works out of the box, that is what we all hope, but life is not always that easy, so I will go over how to troubleshoot stuff that goes wrong.
+
+
