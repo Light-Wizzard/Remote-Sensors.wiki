@@ -28,7 +28,7 @@ There are many things that will void the Warranty on a good day, and design is t
 2. [Smarthome Protection from weather like Freezing, Flooding, Gas, Smoke, or Fires.](https://github.com/Light-Wizzard/Remote-Sensors/wiki/Lessons-Usage-Protection)
 3. [Automation for anything that requires remote monitoring.](https://github.com/Light-Wizzard/Remote-Sensors/wiki/Lessons-Usage-Automation)
 4. [Grow rooms.](https://github.com/Light-Wizzard/Remote-Sensors/wiki/Lessons-Usage-Grow-Rooms)
-5. [Animal or livestock rooms.]()
+5. [Animal or livestock rooms.](https://github.com/Light-Wizzard/Remote-Sensors/wiki/Lessons-Animal)
 6. [Home Entertainment.]()
 7. [Emergency Communications device with UPS]().
 8. [Running Unreal-Engine Portals.]()
