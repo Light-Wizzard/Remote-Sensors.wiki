@@ -1,1 +1,6 @@
 # Lessons Usage
+How you use this Remote Sensor Project is broken down into its main components, you have the Motherboard, this can be the Pi 4 with 4 GB or more Compute Module 4 or the Nvidia board, and those are two separate topics, but the thing they both have in common is the interface, I want a Qt QML QScript or Javascript, and some C++ backend that runs as a service to update the web pages and data for the Smartphone Andriod app we will be writing for it, this can also run from any laptop, and can run on Windows, Mac, iOS, Linux or anything that Qt Supports, and that is a lot, including the Pi and Nvidia we will find out.
+
+The computer is what communicates will all the Remote Sensors, I call them remote because they are attached by a PoE cable, so must be remotely located from where the Computer is, but not the Internet or Cell phone, and why those are the heart of this machine.
+
+There are many types of Sensors at Waveshare, and many more on the Internet that would also work, but I have to limit my discussion to ones I can buy and work with, so I can make these videos from a working example, and even one that is worth buying or investing the money for parts and Doing It Yourself (DIY) as an Open Source, but I can not say Open Hardware, since this is all from a company who sells these types of products.
