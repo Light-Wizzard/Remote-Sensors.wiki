@@ -1,6 +1,6 @@
 # Lessons
 
-1. [Overview](https://github.com/Light-Wizzard/Remote-Sensors/wiki/Lessons-Overview)
+1. [Overview of Remote Sensor Project](https://github.com/Light-Wizzard/Remote-Sensors/wiki/Lessons-Overview)
 2. [Motherboard](https://github.com/Light-Wizzard/Remote-Sensors/wiki/Lessons-Motherboard)
 3. [SSD](https://github.com/Light-Wizzard/Remote-Sensors/wiki/Lessons-SSD)
 4. [Sensor-Interface](https://github.com/Light-Wizzard/Remote-Sensors/wiki/Lessons-Sensor-Interface)
