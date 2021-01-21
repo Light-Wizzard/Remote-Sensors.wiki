@@ -24,7 +24,7 @@ There are many things that will void the Warranty on a good day, and design is t
 * Why would I want a Remote Sensor Machine? Why wouldn't you, do you want to know the weather outside without going there?
 
 ## Top things to do with a Remote Sensor Machine
-1. [Smarthome Security for all Doors, Windows, Sounds, Lights, Gas, Smoke, even more things like identifying people in the view of a camera.]()
+1. [Smarthome Security for all Doors, Windows, Sounds, Lights, Gas, Smoke, even more things like identifying people in the view of a camera.](https://github.com/Light-Wizzard/Remote-Sensors/wiki/Lessons-Usage-Security)
 2. [Smarthome Protection from weather like Freezing, Flooding, Gas, Smoke, or Fires.]()
 3. [Automation for anything that requires remote monitoring.]()
 4. [Grow rooms.]()
