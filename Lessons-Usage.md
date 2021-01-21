@@ -8,7 +8,7 @@ There are many types of Sensors at Waveshare, and many more on the Internet that
 ## Legal Warning
 Usage of any machine you build is up to the end-user and regulated by Laws, in this case when it comes to Remote Sensors, there are many laws, and one is that you must own the Property you are Monitoring, you cannot Monitor Public Land without the BLM's approval, so this machine is only intended for use on Privily owned lands, where such person is the same person monitoring it.
 
-## Manufacture and Distributors Disclosurses
+## Manufacture and Distributors Disclosures
 By Law I will update this to disclose any affiliation with any Company or Manufacturer, I have none to declare at this time, but by Law, I must inform you of this Discloser, this is not Open Source Hardware, but the Software that goes on it is, and I do not get paid to promote anything, in fact, I ask them what they are promoting for the future so I am up to date, and I have to order parts just like everyone else, only I have to make the decision which part we use, and sure you can substitute parts, and new ones will become available all the time, so I will have archived versions, and disclosures can change from one project to the next put not apply to all of them, so I will only update it here, to make it easier to find.
 
 ## Warranty
@@ -25,7 +25,7 @@ There are many things that will void the Warranty on a good day, and design is t
 
 ## Top things to do with a Remote Sensor Machine
 1. [Smarthome Security for all Doors, Windows, Sounds, Lights, Gas, Smoke, even more things like identifying people in the view of a camera.](https://github.com/Light-Wizzard/Remote-Sensors/wiki/Lessons-Usage-Security)
-2. [Smarthome Protection from weather like Freezing, Flooding, Gas, Smoke, or Fires.]()
+2. [Smarthome Protection from weather like Freezing, Flooding, Gas, Smoke, or Fires.](https://github.com/Light-Wizzard/Remote-Sensors/wiki/Lessons-Usage-Protection)
 3. [Automation for anything that requires remote monitoring.]()
 4. [Grow rooms.]()
 5. [Animal or livestock rooms.]()
