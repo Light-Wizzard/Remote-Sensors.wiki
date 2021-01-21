@@ -18,4 +18,4 @@ Now for our Part List
 * SKU: 9467 https://www.waveshare.com/sensors-pack.htm
 * SKU: 10042 https://www.waveshare.com/arpi600.htm
 
-[Lessons](https://github.com/Light-Wizzard/Remote-Sensors/wiki/Lessons)
+If you want to follow along on a detailed PDF and Video guided tour to getting started with an electronic project designed to communicate with Remote Sensors, as I try my best to make this both Educational, but at the same time trying to keep it simple and to the point, so this is my [Lesson](https://github.com/Light-Wizzard/Remote-Sensors/wiki/Lessons) plan.
