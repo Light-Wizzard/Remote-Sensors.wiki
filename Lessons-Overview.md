@@ -21,7 +21,7 @@ My concept is to build all this stuff, and not just show images I downloaded fro
 
 I will cover the Computer in two separate pages, one for the Pi and one for the Nvidia, so this does not get confusing, the two are nothing alike in some ways, and it is those differences we pay for in terms of cost and power, pushing PoE to a shorter limit, and sometimes just not doable and you need to run a charging cable to it, so we must balance this circuit so the wires can handle the load, and using your fingers to feel the wire is not a good idea to rely on, but if it is warm, you may want to meter it.
 
-The Wiki for the Cellular SIM-7500G-H is here https://www.waveshare.com/wiki/SIM7600G-H_4G_HAT
+The Wiki for the Cellular SIM-7500G-H is here https://www.waveshare.com/wiki/SIM7600G-H_4G_HAT but there are many other places to get it from
 
 ![sim7600g-h](https://github.com/Light-Wizzard/Remote-Sensors/blob/main/images/sim7600g-h-4g-hat-7_4.jpeg)
 
@@ -33,8 +33,6 @@ You need a reason to want to use Nvidia over Pi, those reasons are simple, speed
 
 ## Programming Languages
 I will only use C, C++, and Javascript that looks like C, so if you know Javascript or Java, C or C++ is not a problem and for the most part work the other way around as well, since they are all based on C, and I will only use Qt QML, C++, and Javascript.
-
-There is programming done on the MCU / Arm boards https://www.waveshare.com/product/mcu-tools/core-boards-compact-boards/stm32-core.htm and I am starting to sound like a Waveshare sponsor, but they really do have the best products that work together in an industrial application, so I am going to share this knowledge with you, so you can build your own Remote Sensor, so keep in mind all these platforms have their own language, most use Javascript or C structure, but not all.
 
 ## Animation
 I like to use [Blender](https://github.com/blender) and [Unreal-Engine](https://github.com/Light-Wizzard/UnrealEngine) to make animations, and [KiCad](https://github.com/KiCad) for Electronic Schematics, so I will teach all 3.
