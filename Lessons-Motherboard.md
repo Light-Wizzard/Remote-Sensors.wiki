@@ -1,19 +1,16 @@
 # Lessons Motherboard
 
 ## Motherboard
-The Motherboards I will use are based on the Raspberry Pi or Nvidia, I will have separate Wiki pages for each project.
+The Motherboards I will use are based on the Raspberry Pi, Nvidia, or some other platform, I will have separate Wiki pages for each project.
 
-The first board I will talk about is the Compute Module 4 PoE board, PoE is Power Over Internet cable, and we will be using that to talk to our Remote Sensors.
+I decided to build my own system from scratch, and instead of buying a Pi or Nvidia or any other platform, I will instead just get their Schematics, and add them all to one board, and hook them up, and then have the board manufactured as one board.
 
-![compute-module-4-poe-board](https://github.com/Light-Wizzard/Remote-Sensors/blob/main/images/compute-module-4-poe-board-5.jpeg)
+There are too many versions of Linux and I am now using Linux Mint, so I will make a generic link to go after any Linux Mint Links, I am doing this whole project using Linux Mint, so I want to make the Instructions go with what I am doing and how I am doing it, and that only applies to Linux, and what version does not matter to me, I have used many over the years, if you have something Different see the Generic Link
 
-This show the PI 4 with 4 GB Ram and a 32 GB eMMC Flash https://www.waveshare.com/compute-module-4.htm?sku=18795
+* [KiCad 6 for Linux Mint](https://kicad.org/download/linux-mint/)
+* [KiCad 6 for Linux Generic](https://kicad.org/download/)
+* [Pi 4 Model B](https://raspberrypiwiki.com/Raspberry_Pi_4_Model_B/)
+* [Pi 4 Model B Specifications](https://www.raspberrypi.org/products/raspberry-pi-4-model-b/specifications/)
+* [More Schematics](https://www.raspberrypi.org/documentation/hardware/computemodule/schematics.md)
 
-![Compute-Module-4-POE-Board](https://github.com/Light-Wizzard/Remote-Sensors/blob/main/images/Compute-Module-4-POE-Board-details-1.jpeg)
-
-![Compute-Module-4-POE-Board](https://github.com/Light-Wizzard/Remote-Sensors/blob/main/images/Compute-Module-4-POE-Board-details-5.jpeg)
-
-![Compute-Module-4-POE-Board](https://github.com/Light-Wizzard/Remote-Sensors/blob/main/images/Compute-Module-4-POE-Board-details-intro.jpeg)
-
-![Compute-Module-4-POE-Board](https://github.com/Light-Wizzard/Remote-Sensors/blob/main/images/Compute-Module-4-POE-Board-details-size.jpeg)
 
