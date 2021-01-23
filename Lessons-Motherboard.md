@@ -19,6 +19,7 @@ Digi-Key makes it as easy as 1, 2, 3, setup using Nightly Development Builds if 
 1. [Digi-Key Leaning Center](https://www.digikey.com/en/maker/stem-diy)
 2. [Digi-Key Video Center](https://www.digikey.com/en/maker/learn)
 3. [Digi-Key KiCad course](https://www.youtube.com/playlist?list=PLEBQazB0HUyRVK1RpHIjyjuTxn5srz6XM)
+* [Create a CM4](https://www.digikey.com/en/maker/projects/creating-a-raspberry-pi-compute-module-4-cm4-carrier-board-in-kicad/7812da347e5e409aa28d59ea2aaea490)
 
 
 * [Pi 4 Model B](https://raspberrypiwiki.com/Raspberry_Pi_4_Model_B/)
