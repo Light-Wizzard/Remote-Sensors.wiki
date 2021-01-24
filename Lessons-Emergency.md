@@ -1,0 +1,2 @@
+# Emergency Communication
+Emergency Communication is what this device is designed for, by default, the system can be used for security, remote sensor monitoring, and other uses, and it has builtin UPS in case of a power outage, and the PoE can keep the remote devices powered up during such a power outage, and will also provide front panel recharging ports for Smartphones, Laptops and other devices.
