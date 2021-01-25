@@ -1,0 +1,50 @@
+# Equipment
+
+1. Multimeter
+2. Logic Analyzer
+3. Oscilloscope
+4. Power Supply
+5. Soldering Station
+
+## Multimeter
+You can use an Oscilloscope
+
+## Logic Analyzer
+You can get an Oscilloscope with Logic Analyzer and that is a far better option in my opinion.
+
+## Oscilloscope
+* 50 to 500 MHz
+* Mixed Signal 
+* Buss Decoder for I2C
+* Logic Analyzer
+* Multimeter
+
+### Cost
+I used Amazon to get my cost and equipment list, after looking at all of them, I decided on Siglent, not crazy about licenses, but it pays for the cost of writing the software so I understand it, but it is a one-time purchase. 
+
+List in my order of preference
+
+1. Siglent 200 MHz $740 https://www.amazon.com/SIGLENT-SDS1204X-Phosphor-Oscilloscope-4-channel/dp/B07DK919MT
+2. Siglent 100 MHz $500 https://www.amazon.com/Siglent-SDS1104X-oscilloscope-channels-standard/dp/B0771N1ZF9
+3. Siglent 200 MHz $720 for a 2-channel, Amazon does not list the 4-channel https://www.amazon.com/Siglent-Technologies-SDS2202X-Phosphor-Oscilloscope/dp/B07SHYWKPY
+
+
+I show both because it is a toss-up, the 100 MHz system has more options built into it, but you have them in the 200 MHz also, and it just comes down to licenses from what I can see, and I have no idea if I need 200 MHz, the cost is always what determines this other than need and I have no idea if I have this need, these are the cheapest entry-level Oscilloscope and not professional-grade, those start at over a grand.
+
+
+Siglent products you have to purchase the extras plus licenses
+
+Siglent Mixed Signal Hardware Option
+https://www.amazon.com/dp/B08PDYLVYG
+
+Siglent License $110 https://siglentna.com/product/mso-digital-activation-license-sds1000x-e-series/
+
+## Power Supply
+
+
+## Soldering Station
+$70 YIHUA 929D-II Digital Auto Solder Feed https://www.amazon.com/dp/B08BK4QGS3
+
+$100 YIHUA 862BD+ SMD ESD Safe 2 in 1 Soldering Iron Hot Air Rework Station with Multiple Functions https://www.amazon.com/dp/B07S4GPM66
+
+
