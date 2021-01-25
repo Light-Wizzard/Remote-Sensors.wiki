@@ -1,4 +1,6 @@
 # Equipment
+You can spend a ton of money on Equipment and Parts, these are the ones I want and are only a reference to what you might want, but I keep cost in mind and what will work.
+
 
 1. Multimeter
 2. Logic Analyzer
@@ -26,10 +28,8 @@ List in my order of preference
 
 1. Siglent 200 MHz $740 https://www.amazon.com/SIGLENT-SDS1204X-Phosphor-Oscilloscope-4-channel/dp/B07DK919MT
 2. Siglent 100 MHz $500 https://www.amazon.com/Siglent-SDS1104X-oscilloscope-channels-standard/dp/B0771N1ZF9
-3. Siglent 200 MHz $720 for a 2-channel, Amazon does not list the 4-channel https://www.amazon.com/Siglent-Technologies-SDS2202X-Phosphor-Oscilloscope/dp/B07SHYWKPY
 
-
-I show both because it is a toss-up, the 100 MHz system has more options built into it, but you have them in the 200 MHz also, and it just comes down to licenses from what I can see, and I have no idea if I need 200 MHz, the cost is always what determines this other than need and I have no idea if I have this need, these are the cheapest entry-level Oscilloscope and not professional-grade, those start at over a grand.
+I show both because it is a toss-up, the 100 MHz system has more options built into it, but you have them in the 200 MHz also, and it just comes down to licenses from what I can see, and I have no idea if I need 200 MHz, the cost is always what determines this other than need and I have no idea if I have this need, these are the cheapest entry-level Oscilloscope and not professional-grade, those start at over a grand, I do not need that grade for what I am doing, if I was to need to certify something, that would change, I always look at the cost.
 
 
 Siglent products you have to purchase the extras plus licenses
@@ -40,7 +40,11 @@ https://www.amazon.com/dp/B08PDYLVYG
 Siglent License $110 https://siglentna.com/product/mso-digital-activation-license-sds1000x-e-series/
 
 ## Power Supply
+$130 Programmable 60V/5A DC Power Supply Variable
+https://www.amazon.com/HANMATEK-Programmable-Variable-Regulated-Interface/dp/B08G19MMD1
 
+$100 Variable 120V 3A DC Power Supply
+https://www.amazon.com/Kungber-Adjustable-Switching-Regulated-Adjustments/dp/B08DJ25QL2
 
 ## Soldering Station
 $70 YIHUA 929D-II Digital Auto Solder Feed https://www.amazon.com/dp/B08BK4QGS3
