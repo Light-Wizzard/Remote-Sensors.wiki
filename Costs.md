@@ -15,7 +15,7 @@ You can spend a ton of money on Equipment and Parts, these are the ones I want a
 You can use an Oscilloscope
 
 * Infrared Thermometer No Touch Digital Laser Temperature Gun $25 https://www.amazon.com/dp/B07LBNWQXV
-* Seek Thermal Compact – All-Purpose Thermal Imaging Camera for Android MicroUSB $200 https://www.amazon.com/dp/B00NYWAHHM
+* Seek Thermal Imaging Camera for Android MicroUSB $200 https://www.amazon.com/dp/B00NYWAHHM
 
 ## Logic Analyzer
 You can get an Oscilloscope with Logic Analyzer and that is a far better option in my opinion.
@@ -46,12 +46,12 @@ Siglent Mixed Signal Hardware Option $400 https://www.amazon.com/dp/B08PDYLVYG
 Siglent License $110 https://siglentna.com/product/mso-digital-activation-license-sds1000x-e-series/
 
 ## Power Supply
-* $130 Programmable 60V/5A DC Power Supply Variable https://www.amazon.com/HANMATEK-Programmable-Variable-Regulated-Interface/dp/B08G19MMD1
+* $130 Programmable DC Power Supply https://www.amazon.com/HANMATEK-Programmable-Variable-Regulated-Interface/dp/B08G19MMD1
 * $55 Variable 120V 3A DC Power Supply https://www.amazon.com/Variable-4Digital-Adjustable-Regulated-Switching/dp/B08FSK1WP2
 
 ## Soldering Station
 * $70 YIHUA 929D-II Digital Auto Solder Feed https://www.amazon.com/dp/B08BK4QGS3
-* $100 YIHUA 862BD+ SMD ESD Safe 2 in 1 Soldering Iron Hot Air Rework Station with Multiple Functions https://www.amazon.com/dp/B07S4GPM66
+* $100 YIHUA Soldering Iron Hot Air Rework Station https://www.amazon.com/dp/B07S4GPM66
 * $40 Fume Extractor https://www.amazon.com/dp/B07VWDN29F
 * $13 Flux https://www.amazon.com/dp/B07LB6JZTY
 * $170 Vacuum Wet/Dry https://www.amazon.com/dp/B08P6KNTWG
