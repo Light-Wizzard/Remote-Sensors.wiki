@@ -8,12 +8,18 @@ You can spend a ton of money on Equipment and Parts, these are the ones I want a
 4. Power Supply
 5. Soldering Station
 6. Function Generator
+7. Platforms
+8. Parts
 
 ## Multimeter
 You can use an Oscilloscope
 
+* Infrared Thermometer No Touch Digital Laser Temperature Gun $25 https://www.amazon.com/dp/B07LBNWQXV
+* Seek Thermal Compact – All-Purpose Thermal Imaging Camera for Android MicroUSB $200 https://www.amazon.com/dp/B00NYWAHHM
+
 ## Logic Analyzer
 You can get an Oscilloscope with Logic Analyzer and that is a far better option in my opinion.
+* $20 Logic Probe https://www.amazon.com/dp/B000Z9HAP4
 
 ## Oscilloscope
 * 50 to 500 MHz
@@ -35,7 +41,7 @@ I show both because it is a toss-up, the 100 MHz system has more options built i
 
 Siglent products you have to purchase the extras plus licenses
 
-Siglent Mixed Signal Hardware Option https://www.amazon.com/dp/B08PDYLVYG
+Siglent Mixed Signal Hardware Option $400 https://www.amazon.com/dp/B08PDYLVYG
 
 Siglent License $110 https://siglentna.com/product/mso-digital-activation-license-sds1000x-e-series/
 
@@ -48,7 +54,33 @@ Siglent License $110 https://siglentna.com/product/mso-digital-activation-licens
 * $100 YIHUA 862BD+ SMD ESD Safe 2 in 1 Soldering Iron Hot Air Rework Station with Multiple Functions https://www.amazon.com/dp/B07S4GPM66
 * $40 Fume Extractor https://www.amazon.com/dp/B07VWDN29F
 * $13 Flux https://www.amazon.com/dp/B07LB6JZTY
+* $170 Vacuum Wet/Dry https://www.amazon.com/dp/B08P6KNTWG
 
 ## Function Generator
 Start at $333 Siglent Technologies SDG1032X Arbitrary Waveform https://www.amazon.com/Siglent-Technologies-SDG1032X-Arbitrary-Waveform/dp/B01LECZU98/
 
+## Platforms
+* $20 Due R3 Development Board SAM3X8E 32bit ARM Microcontrolle https://www.amazon.com/dp/B07MKXZ6MM/
+* $60 Mega 2560 Complete Ultimate Starter Kit https://www.amazon.com/dp/B01EWNUUUA
+* $153 Raspberry Pi 4 8GB and ARPI600 Sensors https://www.amazon.com/dp/B089DCH3F4
+* 
+* 
+* 
+
+## Parts
+
+* $33 Sensor Modules Kit 37 in 1 https://www.amazon.com/dp/B01MG49ZQ5 
+* $18 Sensors Assortment Kit 37 https://www.amazon.com/dp/B07KJYR8K1
+* $22 Smart Home Sensor Modules Kit https://www.amazon.com/dp/B01J9GD3DG
+* $53 48 Sensors Modules Starter Kit https://www.amazon.com/dp/B07K6L2VRB
+* $200 GAR Monster Starter Kit https://www.amazon.com/dp/B07B7JJQMF
+* $50 PNI RM3100 Geomagnetism Sensor Module High Accuracy https://www.amazon.com/dp/B07MZRXS9R
+* $40 Magnetometer Compensation Chip PNI RM3100 High-Accuracy https://www.amazon.com/dp/B01N5QL0XC
+* $30 Sense HAT (B) I2C Interface Onboard Multi Powerful Sensors https://www.amazon.com/dp/B07W6LPB76
+* $13 Holder Breadboard Kit with solderless Circuit Board https://www.amazon.com/dp/B07ZYR7R8X
+* $15 Lightning Sensor https://www.amazon.com/dp/B078N1Q7CJ
+* $80 AMG8833 IR 8x8 Infrared Thermal Imager Array https://www.amazon.com/dp/B07L3MSCY5
+* $15 Air Pressure Sensor https://www.amazon.com/dp/B01DUDNVAE
+* $20 Air Quality Sensor - SGP30 https://www.amazon.com/dp/B08BBCYB38
+* $90 Cellular 4G/3G/2G/GSM/GPRS/GNSS HAT SIM7600G-H https://www.amazon.com/dp/B0824P4B7M 
+* 
