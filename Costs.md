@@ -7,9 +7,8 @@ You can spend a ton of money on Equipment and Parts, these are the ones I want a
 3. Oscilloscope
 4. Power Supply
 5. Soldering Station
-6. Function Generator
-7. Platforms
-8. Parts
+6. Platforms
+7. Parts
 
 ## Multimeter
 You can use an Oscilloscope
@@ -34,7 +33,7 @@ I used Amazon to get my cost and equipment list, after looking at all of them, I
 I found two oscilloscopes I like, the first has a lot more options with a Spectrum Analyzer, Function Generator, DMM making it a better value
 
 * $2,000 GW Instek MDO-2204EX https://www.amazon.com/Instek-MDO-2204EX-Spectrum-Analyzer-Supply/dp/B07DRBV9M4/
-* 200MHz, 4-channel, DSO, Spectrum analyzer, dual-channel 25MHz AWG, 5,000 count DMM, and power supply
+* 200MHz, 4-channel, DSO, Spectrum Analyzer, dual-channel 25MHz AWG, 5,000 count DMM, and power supply
 * MDO-2000E series oscilloscope
 * 4 channels / 200 MHz bandwidth
 * 25 MHz arbitrary waveform generator
@@ -42,15 +41,24 @@ I found two oscilloscopes I like, the first has a lot more options with a Spectr
 
 or
 
-* $1,250 Siglent 200 MHz $740 + extras https://www.amazon.com/SIGLENT-SDS1204X-Phosphor-Oscilloscope-4-channel/dp/B07DK919MT/
+Note: This does not have a Spectrum Analyzer therefore by the time you add it this costs more since they start at over a thousand, making the GW a better deal, I have this option to save money if you do not need the Spectrum Analyzer.
+
+* $1,583 Siglent 200 MHz $740 + extras https://www.amazon.com/SIGLENT-SDS1204X-Phosphor-Oscilloscope-4-channel/dp/B07DK919MT/
 
 I show both because it is a toss-up, the 100 MHz system has more options built into it, but you have them in the 200 MHz also, and it just comes down to licenses from what I can see, and I have no idea if I need 200 MHz, the cost is always what determines this other than need and I have no idea if I have this need, these are the cheapest entry-level Oscilloscope and not professional-grade, those start at over a grand, I do not need that grade for what I am doing, if I was to need to certify something, that would change, I always look at the cost.
 
 Siglent products you have to purchase the extras plus licenses
 
-Siglent Mixed Signal Hardware Option $400 https://www.amazon.com/dp/B08PDYLVYG
+$400 Siglent Mixed Signal Hardware Option https://www.amazon.com/dp/B08PDYLVYG
 
-Siglent License $110 https://siglentna.com/product/mso-digital-activation-license-sds1000x-e-series/
+$110 Siglent License https://siglentna.com/product/mso-digital-activation-license-sds1000x-e-series/
+
+$333 Function Generator: SDG1032X Arbitrary Waveform https://www.amazon.com/Siglent-Technologies-SDG1032X-Arbitrary-Waveform/dp/B01LECZU98/
+
+I did not factor in these since I am not sure I would purchase them over cheaper units.
+
+* $1,395 Spectrum Analyzer https://www.amazon.com/Siglent-Technologies-SSA3021X-TG-Spectrum-Analyzers/dp/B08C37Z1X6
+* $390 Digital-Multimeter https://www.amazon.com/Siglent-Technologies-SDM3045X-Digital-Multimeter/dp/B01IXPKIV4
 
 ## DC Power Supply
 You will need more than one Power Supply
@@ -65,9 +73,6 @@ You will need more than one Power Supply
 * $170 Vacuum Wet/Dry https://www.amazon.com/dp/B08P6KNTWG
 * $53 Air Blower https://www.amazon.com/dp/B01BI4UQK0
 * $13 Circuit Board Holder https://www.amazon.com/dp/B00Q2TTQEE
-
-## Function Generator
-Start at $333 SDG1032X Arbitrary Waveform https://www.amazon.com/Siglent-Technologies-SDG1032X-Arbitrary-Waveform/dp/B01LECZU98/
 
 ## Platforms
 * $153 Pi 4 8GB and ARPI600 Sensors https://www.amazon.com/dp/B089DCH3F4
