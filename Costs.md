@@ -33,17 +33,16 @@ I used Amazon to get my cost and equipment list, after looking at all of them, I
 
 I found two oscilloscopes I like, the first has a lot more options with a Spectrum Analyzer, Function Generator, DMM making it a better value
 
-GW Instek MDO-2204EX - 4 Ch/200 MHz DSO with Spectrum Analyzer, 25 MHz AWG, DMM, and Power Supply 
+* $2,000 GW Instek MDO-2204EX https://www.amazon.com/Instek-MDO-2204EX-Spectrum-Analyzer-Supply/dp/B07DRBV9M4/
 * 200MHz, 4-channel, DSO, Spectrum analyzer, dual-channel 25MHz AWG, 5,000 count DMM, and power supply
 * MDO-2000E series oscilloscope
 * 4 channels / 200 MHz bandwidth
 * 25 MHz arbitrary waveform generator
 * Spectrum analyzer 
-https://www.amazon.com/Instek-MDO-2204EX-Spectrum-Analyzer-Supply/dp/B07DRBV9M4/
 
 or
 
-* $740 Siglent 200 MHz https://www.amazon.com/SIGLENT-SDS1204X-Phosphor-Oscilloscope-4-channel/dp/B07DK919MT/
+* $1,250 Siglent 200 MHz $740 + extras https://www.amazon.com/SIGLENT-SDS1204X-Phosphor-Oscilloscope-4-channel/dp/B07DK919MT/
 
 I show both because it is a toss-up, the 100 MHz system has more options built into it, but you have them in the 200 MHz also, and it just comes down to licenses from what I can see, and I have no idea if I need 200 MHz, the cost is always what determines this other than need and I have no idea if I have this need, these are the cheapest entry-level Oscilloscope and not professional-grade, those start at over a grand, I do not need that grade for what I am doing, if I was to need to certify something, that would change, I always look at the cost.
 
