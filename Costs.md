@@ -13,6 +13,7 @@ You can spend a ton of money on Equipment and Parts, these are the ones I want a
 
 ## Multimeter
 You can use an Oscilloscope
+* $40 Digital Multimeter https://www.amazon.com/gp/product/B07SHLS639
 
 * Infrared Thermometer No Touch Digital Laser Temperature Gun $25 https://www.amazon.com/dp/B07LBNWQXV
 * Seek Thermal Imaging Camera for Android MicroUSB $200 https://www.amazon.com/dp/B00NYWAHHM
