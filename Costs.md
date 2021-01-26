@@ -14,13 +14,12 @@ You can spend a ton of money on Equipment and Parts, these are the ones I want a
 ## Multimeter
 You can use an Oscilloscope
 * $40 Digital Multimeter https://www.amazon.com/gp/product/B07SHLS639
-
-* Infrared Thermometer No Touch Digital Laser Temperature Gun $25 https://www.amazon.com/dp/B07LBNWQXV
-* Seek Thermal Imaging Camera for Android MicroUSB $200 https://www.amazon.com/dp/B00NYWAHHM
+* $25 Infrared Thermometer No Touch Digital Laser Temperature Gun https://www.amazon.com/dp/B07LBNWQXV
+* $200 Seek Thermal Imaging Camera for Android MicroUSB https://www.amazon.com/dp/B00NYWAHHM
 
 ## Logic Analyzer
 You can get an Oscilloscope with Logic Analyzer and that is a far better option in my opinion.
-* $20 Logic Probe https://www.amazon.com/dp/B000Z9HAP4
+* $40 Logic Probe https://www.amazon.com/GW-Instek-GLP-1A-Operating-Frequency/dp/B0094JTVS0
 
 ## Oscilloscope
 * 50 to 500 MHz
@@ -30,6 +29,18 @@ You can get an Oscilloscope with Logic Analyzer and that is a far better option 
 * Multimeter
 
 ### Cost
+I found two oscilloscopes I like, the first has a lot more options with a Spectrum Analyzer, Function Generator, DMM making it a better value
+
+GW Instek MDO-2204EX - 4 Ch/200 MHz DSO with Spectrum Analyzer, 25 MHz AWG, DMM, and Power Supply 
+* 200MHz, 4-channel, DSO, Spectrum analyzer, dual-channel 25MHz AWG, 5,000 count DMM, and power supply
+* MDO-2000E series oscilloscope
+* 4 channels / 200 MHz bandwidth
+* 25 MHz arbitrary waveform generator
+* Spectrum analyzer 
+https://www.amazon.com/Instek-MDO-2204EX-Spectrum-Analyzer-Supply/dp/B07DRBV9M4/
+
+or
+
 I used Amazon to get my cost and equipment list, after looking at all of them, I decided on Siglent, not crazy about licenses, but it pays for the cost of writing the software so I understand it, but it is a one-time purchase. 
 
 * $740 Siglent 200 MHz https://www.amazon.com/SIGLENT-SDS1204X-Phosphor-Oscilloscope-4-channel/dp/B07DK919MT/
@@ -42,6 +53,7 @@ Siglent products you have to purchase the extras plus licenses
 Siglent Mixed Signal Hardware Option $400 https://www.amazon.com/dp/B08PDYLVYG
 
 Siglent License $110 https://siglentna.com/product/mso-digital-activation-license-sds1000x-e-series/
+
 
 ## DC Power Supply
 You will need more than one Power Supply
