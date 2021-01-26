@@ -32,10 +32,7 @@ You can get an Oscilloscope with Logic Analyzer and that is a far better option 
 ### Cost
 I used Amazon to get my cost and equipment list, after looking at all of them, I decided on Siglent, not crazy about licenses, but it pays for the cost of writing the software so I understand it, but it is a one-time purchase. 
 
-List in my order of preference you do not need both only one
-
-1. $740 Siglent 200 MHz https://www.amazon.com/SIGLENT-SDS1204X-Phosphor-Oscilloscope-4-channel/dp/B07DK919MT
-2. $500 Siglent 100 MHz https://www.amazon.com/Siglent-SDS1104X-oscilloscope-channels-standard/dp/B0771N1ZF9
+* $740 Siglent 200 MHz https://www.amazon.com/SIGLENT-SDS1204X-Phosphor-Oscilloscope-4-channel/dp/B07DK919MT
 
 I show both because it is a toss-up, the 100 MHz system has more options built into it, but you have them in the 200 MHz also, and it just comes down to licenses from what I can see, and I have no idea if I need 200 MHz, the cost is always what determines this other than need and I have no idea if I have this need, these are the cheapest entry-level Oscilloscope and not professional-grade, those start at over a grand, I do not need that grade for what I am doing, if I was to need to certify something, that would change, I always look at the cost.
 
