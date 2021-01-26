@@ -46,9 +46,10 @@ Siglent Mixed Signal Hardware Option $400 https://www.amazon.com/dp/B08PDYLVYG
 
 Siglent License $110 https://siglentna.com/product/mso-digital-activation-license-sds1000x-e-series/
 
-## Power Supply
-* $130 Programmable DC Power Supply https://www.amazon.com/HANMATEK-Programmable-Variable-Regulated-Interface/dp/B08G19MMD1
-* $55 Variable 120V 3A DC Power Supply https://www.amazon.com/Variable-4Digital-Adjustable-Regulated-Switching/dp/B08FSK1WP2
+## DC Power Supply
+You will need more than one Power Supply
+* $130 Programmable https://www.amazon.com/HANMATEK-Programmable-Variable-Regulated-Interface/dp/B08G19MMD1
+* $55 Variable 120V 3A https://www.amazon.com/Variable-4Digital-Adjustable-Regulated-Switching/dp/B08FSK1WP2
 
 ## Soldering Station
 * $70 YIHUA 929D-II Digital Auto Solder Feed https://www.amazon.com/dp/B08BK4QGS3
@@ -67,7 +68,7 @@ Start at $333 SDG1032X Arbitrary Waveform https://www.amazon.com/Siglent-Technol
 * $20 Due R3 Development Board SAM3X8E 32bit ARM https://www.amazon.com/dp/B07MKXZ6MM/
 * $60 Mega 2560 Complete Ultimate Starter Kit https://www.amazon.com/dp/B01EWNUUUA
 * $70 Uno R3 and Sensor Kit https://www.amazon.com/dp/B017W15HT8
-* $18 Nano Real Time Clock Kit https://www.amazon.com/WayinTop-Tutorial-Arduino-Development-Breadboard/dp/B082X9MGYR
+* $18 Nano Real-Time Clock Kit https://www.amazon.com/WayinTop-Tutorial-Arduino-Development-Breadboard/dp/B082X9MGYR
 * $60 NVIDIA Jetson Nano 2GB Developer Kit https://www.amazon.com/NVIDIA-Jetson-Nano-Developer-945-13541-0000-000/dp/B08J157LHH
 
 ## Parts
@@ -87,3 +88,5 @@ Start at $333 SDG1032X Arbitrary Waveform https://www.amazon.com/Siglent-Technol
 * $20 Air Quality Sensor - SGP30 https://www.amazon.com/dp/B08BBCYB38
 * $90 Cellular 4G/3G/2G/GSM/GPRS/GNSS HAT SIM7600G-H https://www.amazon.com/dp/B0824P4B7M 
 * $10 I2C Hub https://www.amazon.com/dp/B07CW54T2S
+
+You will need a lot more equipment and parts than this, but this is a start.
