@@ -55,15 +55,17 @@ Siglent License $110 https://siglentna.com/product/mso-digital-activation-licens
 * $40 Fume Extractor https://www.amazon.com/dp/B07VWDN29F
 * $13 Flux https://www.amazon.com/dp/B07LB6JZTY
 * $170 Vacuum Wet/Dry https://www.amazon.com/dp/B08P6KNTWG
+* $53 Air Blower https://www.amazon.com/dp/B01BI4UQK0
+* $13 Circuit Board Holder https://www.amazon.com/dp/B00Q2TTQEE
 
 ## Function Generator
 Start at $333 Siglent Technologies SDG1032X Arbitrary Waveform https://www.amazon.com/Siglent-Technologies-SDG1032X-Arbitrary-Waveform/dp/B01LECZU98/
 
 ## Platforms
+* $153 Pi 4 8GB and ARPI600 Sensors https://www.amazon.com/dp/B089DCH3F4
 * $20 Due R3 Development Board SAM3X8E 32bit ARM Microcontrolle https://www.amazon.com/dp/B07MKXZ6MM/
 * $60 Mega 2560 Complete Ultimate Starter Kit https://www.amazon.com/dp/B01EWNUUUA
-* $153 Raspberry Pi 4 8GB and ARPI600 Sensors https://www.amazon.com/dp/B089DCH3F4
-* 
+* $70 Uno R3 and Sensor Kit https://www.amazon.com/dp/B017W15HT8
 * 
 * 
 
