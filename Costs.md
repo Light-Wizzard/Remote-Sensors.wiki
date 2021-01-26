@@ -33,8 +33,8 @@ I used Amazon to get my cost and equipment list, after looking at all of them, I
 
 List in my order of preference you do not need both only one
 
-1. Siglent 200 MHz $740 https://www.amazon.com/SIGLENT-SDS1204X-Phosphor-Oscilloscope-4-channel/dp/B07DK919MT
-2. Siglent 100 MHz $500 https://www.amazon.com/Siglent-SDS1104X-oscilloscope-channels-standard/dp/B0771N1ZF9
+1. $740 Siglent 200 MHz https://www.amazon.com/SIGLENT-SDS1204X-Phosphor-Oscilloscope-4-channel/dp/B07DK919MT
+2. $500 Siglent 100 MHz https://www.amazon.com/Siglent-SDS1104X-oscilloscope-channels-standard/dp/B0771N1ZF9
 
 I show both because it is a toss-up, the 100 MHz system has more options built into it, but you have them in the 200 MHz also, and it just comes down to licenses from what I can see, and I have no idea if I need 200 MHz, the cost is always what determines this other than need and I have no idea if I have this need, these are the cheapest entry-level Oscilloscope and not professional-grade, those start at over a grand, I do not need that grade for what I am doing, if I was to need to certify something, that would change, I always look at the cost.
 
@@ -59,15 +59,15 @@ Siglent License $110 https://siglentna.com/product/mso-digital-activation-licens
 * $13 Circuit Board Holder https://www.amazon.com/dp/B00Q2TTQEE
 
 ## Function Generator
-Start at $333 Siglent Technologies SDG1032X Arbitrary Waveform https://www.amazon.com/Siglent-Technologies-SDG1032X-Arbitrary-Waveform/dp/B01LECZU98/
+Start at $333 SDG1032X Arbitrary Waveform https://www.amazon.com/Siglent-Technologies-SDG1032X-Arbitrary-Waveform/dp/B01LECZU98/
 
 ## Platforms
 * $153 Pi 4 8GB and ARPI600 Sensors https://www.amazon.com/dp/B089DCH3F4
-* $20 Due R3 Development Board SAM3X8E 32bit ARM Microcontrolle https://www.amazon.com/dp/B07MKXZ6MM/
+* $20 Due R3 Development Board SAM3X8E 32bit ARM https://www.amazon.com/dp/B07MKXZ6MM/
 * $60 Mega 2560 Complete Ultimate Starter Kit https://www.amazon.com/dp/B01EWNUUUA
 * $70 Uno R3 and Sensor Kit https://www.amazon.com/dp/B017W15HT8
-* 
-* 
+* $18 Nano Real Time Clock Kit https://www.amazon.com/WayinTop-Tutorial-Arduino-Development-Breadboard/dp/B082X9MGYR
+* $60 NVIDIA Jetson Nano 2GB Developer Kit https://www.amazon.com/NVIDIA-Jetson-Nano-Developer-945-13541-0000-000/dp/B08J157LHH
 
 ## Parts
 
@@ -85,4 +85,4 @@ Start at $333 Siglent Technologies SDG1032X Arbitrary Waveform https://www.amazo
 * $15 Air Pressure Sensor https://www.amazon.com/dp/B01DUDNVAE
 * $20 Air Quality Sensor - SGP30 https://www.amazon.com/dp/B08BBCYB38
 * $90 Cellular 4G/3G/2G/GSM/GPRS/GNSS HAT SIM7600G-H https://www.amazon.com/dp/B0824P4B7M 
-* 
+* $10 I2C Hub https://www.amazon.com/dp/B07CW54T2S
