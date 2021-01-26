@@ -7,4 +7,5 @@
 
 If you want to follow along on a detailed PDF and Video guided tour to getting started with an electronic project designed to communicate with Remote Sensors, as I try my best to make this both Educational, but at the same time trying to keep it simple and to the point, so this is my [Lesson](https://github.com/Light-Wizzard/Remote-Sensors/wiki/Lessons) plan.
 
-[Cost](https://github.com/Light-Wizzard/Remote-Sensors/wiki/Costs)
+* [Research & Development](https://github.com/Light-Wizzard/Remote-Sensors/wiki/Research-and-Development)
+* [Cost](https://github.com/Light-Wizzard/Remote-Sensors/wiki/Costs)
