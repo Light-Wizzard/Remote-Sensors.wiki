@@ -101,3 +101,6 @@ You will need more than one Power Supply
 * $10 I2C Hub https://www.amazon.com/dp/B07CW54T2S
 
 You will need a lot more equipment and parts than this, but this is a start.
+
+## Real Cost
+The Real Cost is that to the Human Race if they ignore our Magnetic Poles realigning to make the United States the new South Pole by 2033, and those that believe this will not happen will learn about Science the hard way, because no matter what anyone believes, our Earth will do what it is going to, and the Torah and Bible both told you that God is All Light without Darkness, Gay Pedophiles will tell you the Light is Good and Darkness is Evil just to Get Paid to Alter Boys and to get you to Follow a Shepard thus taking the Mark of the Beast known as a Sheep like Ewe who are stupid enough to eat Yew just to get you to buy and sell Souls known as Electricity, what most of you know as a Brainwave, but most of you who are Normal is only 20 points away from being regarded and ewe prove ewe are Retarded by not understanding Common Sense all Electrical Fields will collapse proving the End of Time is a real event that actually happens throughout History, but yours is all Lies because your Science is based on Lies called Theories.
