@@ -29,6 +29,8 @@ You can get an Oscilloscope with Logic Analyzer and that is a far better option 
 * Multimeter
 
 ### Cost
+I used Amazon to get my cost and equipment list, after looking at all of them, I decided on GW Instek or Siglent but not crazy about licenses, but it pays for the cost of writing the software so I understand it, but it is a one-time purchase. 
+
 I found two oscilloscopes I like, the first has a lot more options with a Spectrum Analyzer, Function Generator, DMM making it a better value
 
 GW Instek MDO-2204EX - 4 Ch/200 MHz DSO with Spectrum Analyzer, 25 MHz AWG, DMM, and Power Supply 
@@ -41,19 +43,15 @@ https://www.amazon.com/Instek-MDO-2204EX-Spectrum-Analyzer-Supply/dp/B07DRBV9M4/
 
 or
 
-I used Amazon to get my cost and equipment list, after looking at all of them, I decided on Siglent, not crazy about licenses, but it pays for the cost of writing the software so I understand it, but it is a one-time purchase. 
-
 * $740 Siglent 200 MHz https://www.amazon.com/SIGLENT-SDS1204X-Phosphor-Oscilloscope-4-channel/dp/B07DK919MT/
 
 I show both because it is a toss-up, the 100 MHz system has more options built into it, but you have them in the 200 MHz also, and it just comes down to licenses from what I can see, and I have no idea if I need 200 MHz, the cost is always what determines this other than need and I have no idea if I have this need, these are the cheapest entry-level Oscilloscope and not professional-grade, those start at over a grand, I do not need that grade for what I am doing, if I was to need to certify something, that would change, I always look at the cost.
-
 
 Siglent products you have to purchase the extras plus licenses
 
 Siglent Mixed Signal Hardware Option $400 https://www.amazon.com/dp/B08PDYLVYG
 
 Siglent License $110 https://siglentna.com/product/mso-digital-activation-license-sds1000x-e-series/
-
 
 ## DC Power Supply
 You will need more than one Power Supply
