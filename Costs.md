@@ -49,6 +49,7 @@ You will need more than one Power Supply
 * $170 Vacuum Wet/Dry https://www.amazon.com/dp/B08P6KNTWG
 * $53 Air Blower https://www.amazon.com/dp/B01BI4UQK0
 * $13 Circuit Board Holder https://www.amazon.com/dp/B00Q2TTQEE
+* $290 Reflow Oven https://www.amazon.com/Mophorn-Soldering-Professional-Automatic-Efficiency/dp/B088T1NB16
 
 ## Platforms
 * $153 Pi 4 8GB and ARPI600 Sensors https://www.amazon.com/dp/B089DCH3F4
