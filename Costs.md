@@ -21,44 +21,20 @@ You can get an Oscilloscope with Logic Analyzer and that is a far better option 
 * $40 Logic Probe https://www.amazon.com/GW-Instek-GLP-1A-Operating-Frequency/dp/B0094JTVS0
 
 ## Oscilloscope
-* 50 to 500 MHz
-* Mixed Signal 
-* Buss Decoder for I2C
-* Logic Analyzer
-* Multimeter
+1. Digital Oscilloscope
+2. Spectrum Analyzer
+3. Function Generator
+4. Digital Multimeter
+5. 16 Channel Logic Analyzer
 
-### Cost
-I used Amazon to get my cost and equipment list, after looking at all of them, I decided on GW Instek or Siglent but not crazy about licenses, but it pays for the cost of writing the software so I understand it, but it is a one-time purchase. 
-
-I found two oscilloscopes I like, the first has a lot more options with a Spectrum Analyzer, Function Generator, DMM making it a better value
-
-* $2,000 GW Instek MDO-2204EX https://www.amazon.com/Instek-MDO-2204EX-Spectrum-Analyzer-Supply/dp/B07DRBV9M4/
+* $2,000 GW Instek MDO-2204EA 
 * 200MHz, 4-channel, DSO, Spectrum Analyzer, dual-channel 25MHz AWG, 5,000 count DMM, and power supply
-* MDO-2000E series oscilloscope
+* MDO-2000EA series oscilloscope
 * 4 channels / 200 MHz bandwidth
 * 25 MHz arbitrary waveform generator
 * Spectrum analyzer 
 
-or
-
-Note: This does not have a Spectrum Analyzer therefore by the time you add it this costs more since they start at over a thousand, making the GW a better deal, I have this option to save money if you do not need the Spectrum Analyzer.
-
-* $1,583 Siglent 200 MHz $740 + extras https://www.amazon.com/SIGLENT-SDS1204X-Phosphor-Oscilloscope-4-channel/dp/B07DK919MT/
-
-I show both because it is a toss-up, the 100 MHz system has more options built into it, but you have them in the 200 MHz also, and it just comes down to licenses from what I can see, and I have no idea if I need 200 MHz, the cost is always what determines this other than need and I have no idea if I have this need, these are the cheapest entry-level Oscilloscope and not professional-grade, those start at over a grand, I do not need that grade for what I am doing, if I was to need to certify something, that would change, I always look at the cost.
-
-Siglent products you have to purchase the extras plus licenses
-
-$400 Siglent Mixed Signal Hardware Option https://www.amazon.com/dp/B08PDYLVYG
-
-$110 Siglent License https://siglentna.com/product/mso-digital-activation-license-sds1000x-e-series/
-
-$333 Function Generator: SDG1032X Arbitrary Waveform https://www.amazon.com/Siglent-Technologies-SDG1032X-Arbitrary-Waveform/dp/B01LECZU98/
-
-I did not factor in these since I am not sure I would purchase them over cheaper units.
-
-* $1,395 Spectrum Analyzer https://www.amazon.com/Siglent-Technologies-SSA3021X-TG-Spectrum-Analyzers/dp/B08C37Z1X6
-* $390 Digital-Multimeter https://www.amazon.com/Siglent-Technologies-SDM3045X-Digital-Multimeter/dp/B01IXPKIV4
+https://www.gwinstek.com/en-global/products/detail/MDO-2000A
 
 ## DC Power Supply
 You will need more than one Power Supply
