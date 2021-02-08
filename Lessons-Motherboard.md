@@ -3,12 +3,14 @@ I will use many Evaluation boards from STM
 
 * [STM32 Online Training](https://www.st.com/content/st_com/en/support/learning/stm32-education/stm32-online-training/stm32wl-online-training.html)
 * [STM LoRa WAN Techonlogy](https://www.st.com/en/wireless-transceivers-mcus-and-modules/lorawan-technology.html)
-* [P-NUCLEO-LRWAN3 STM32 Nucleo starter pack for LoRa](https://www.st.com/content/st_com/en/products/evaluation-tools/product-evaluation-tools/stm32-nucleo-expansion-boards/p-nucleo-lrwan3.html)
+* [P-NUCLEO-LRWAN2](https://www.st.com/content/st_com/en/products/evaluation-tools/product-evaluation-tools/stm32-nucleo-expansion-boards/p-nucleo-lrwan2.html)
 
 ## Motherboard
-The P-NUCLEO-LRWAN3 STM32 Nucleo starter pack for LoRa has several boards to it
+The P-NUCLEO-LRWAN2 STM32 Nucleo starter pack for LoRa® technology and high-performance (G)FSK/OOK/(G)MSK modulations is a development tool to learn and quickly develop low-power wide-area network (LPWAN) solutions. The pack contains both an LPWAN end-node and its related gateway. It is compatible with various LoRaWAN® network server providers. P-NUCLEO-LRWAN2 is intended for countries granting radio-communications access in frequency bands higher than 800 MHz. 
 
-![p-nucleo-lrwan3](https://github.com/Light-Wizzard/Remote-Sensors/blob/main/images/p-nucleo-lrwan3.png)
+[P-NUCLEO-LRWAN2](https://www.st.com/content/st_com/en/products/evaluation-tools/product-evaluation-tools/stm32-nucleo-expansion-boards/p-nucleo-lrwan2.html)
+
+![p-nucleo-lrwan2](https://github.com/Light-Wizzard/Remote-Sensors/blob/main/images/p-nucleo-lrwan2.png)
 
 The Gateway has a NUCLEO-F746ZG evaluation board under it
 
