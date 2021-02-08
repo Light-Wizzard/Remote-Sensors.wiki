@@ -52,12 +52,7 @@ You will need more than one Power Supply
 * $290 Reflow Oven https://www.amazon.com/Mophorn-Soldering-Professional-Automatic-Efficiency/dp/B088T1NB16
 
 ## Platforms
-* $153 Pi 4 8GB and ARPI600 Sensors https://www.amazon.com/dp/B089DCH3F4
-* $20 Due R3 Development Board SAM3X8E 32bit ARM https://www.amazon.com/dp/B07MKXZ6MM/
-* $60 Mega 2560 Complete Ultimate Starter Kit https://www.amazon.com/dp/B01EWNUUUA
-* $70 Uno R3 and Sensor Kit https://www.amazon.com/dp/B017W15HT8
-* $18 Nano Real-Time Clock Kit https://www.amazon.com/WayinTop-Tutorial-Arduino-Development-Breadboard/dp/B082X9MGYR
-* $60 NVIDIA Jetson Nano 2GB Developer Kit https://www.amazon.com/NVIDIA-Jetson-Nano-Developer-945-13541-0000-000/dp/B08J157LHH
+* $100  P-NUCLEO-LRWAN3 https://estore.st.com/en/p-nucleo-lrwan3-cpn.html?qty=1
 
 ## Parts
 
