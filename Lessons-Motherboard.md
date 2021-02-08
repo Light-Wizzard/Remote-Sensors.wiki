@@ -28,6 +28,11 @@ USI® in partnership with STMicroelectronics developed the LoRa® expansion boar
 
 ![i-nucleo-lrwan1](https://github.com/Light-Wizzard/Remote-Sensors/blob/main/images/i-nucleo-lrwan1.png)
 
+Sensors onboard
+
+* ST accelerometer and magnetometer sensor (LSM303AGR)
+* ST relative humidity and temperature sensor (HTS221)
+* ST pressure sensor (LPS22HB) 
 
 ## OS
 There are too many versions of Linux and I am now using [Linux Mint](https://www.linuxmint.com/edition.php?id=284), so I will make a generic link to go after any Linux Mint Links, I am doing this whole project using Linux Mint, so I want to make the Instructions go with what I am doing and how I am doing it, and that only applies to Linux, and what version does not matter to me, I have used many over the years, if you have something Different see the Generic Link
