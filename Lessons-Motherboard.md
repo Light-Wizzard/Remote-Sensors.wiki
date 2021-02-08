@@ -24,8 +24,10 @@ The Sensor boards use the STM32 Nucleo-64 development board with STM32L073RZ MCU
 
 [NUCLEO-L073RZ](https://www.st.com/content/st_com/en/products/evaluation-tools/product-evaluation-tools/mcu-mpu-eval-tools/stm32-mcu-mpu-eval-tools/stm32-nucleo-boards/nucleo-l073rz.html)
 
+## OS
 There are too many versions of Linux and I am now using [Linux Mint](https://www.linuxmint.com/edition.php?id=284), so I will make a generic link to go after any Linux Mint Links, I am doing this whole project using Linux Mint, so I want to make the Instructions go with what I am doing and how I am doing it, and that only applies to Linux, and what version does not matter to me, I have used many over the years, if you have something Different see the Generic Link
 
+## CAD
 First, we need to install KiCad, and do not worry if you do not know how to use it, I will post links to a very good series from Digi-Key if your OS does not have KiCad as an option, see the links for Digi-Key after below
 * [KiCad](https://kicad.org/)
 * [KiCad for Linux Mint](https://kicad.org/download/linux-mint/)
