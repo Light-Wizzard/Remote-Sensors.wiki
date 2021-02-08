@@ -20,6 +20,7 @@ The Sensor boards use the STM32 Nucleo-64 development board with STM32L073RZ MCU
 
 ![NUCLEO-L073RZ](https://github.com/Light-Wizzard/Remote-Sensors/blob/main/images/nucleo-l073rz.png)
 
+[NUCLEO-L073RZ](https://www.st.com/content/st_com/en/products/evaluation-tools/product-evaluation-tools/mcu-mpu-eval-tools/stm32-mcu-mpu-eval-tools/stm32-nucleo-boards/nucleo-l073rz.html)
 
 There are too many versions of Linux and I am now using [Linux Mint](https://www.linuxmint.com/edition.php?id=284), so I will make a generic link to go after any Linux Mint Links, I am doing this whole project using Linux Mint, so I want to make the Instructions go with what I am doing and how I am doing it, and that only applies to Linux, and what version does not matter to me, I have used many over the years, if you have something Different see the Generic Link
 
