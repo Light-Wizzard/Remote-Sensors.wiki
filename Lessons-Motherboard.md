@@ -10,6 +10,9 @@ The P-NUCLEO-LRWAN3 STM32 Nucleo starter pack for LoRa has several boards to it
 
 ![p-nucleo-lrwan3](https://github.com/Light-Wizzard/Remote-Sensors/blob/main/images/p-nucleo-lrwan3.png)
 
+The Gateway has a NUCLEO-F746ZG evaluation board under it
+![NUCLEO-F746ZG](https://github.com/Light-Wizzard/Remote-Sensors/blob/main/images/stm32-nucleo-f746zg.png)
+
 There are too many versions of Linux and I am now using [Linux Mint](https://www.linuxmint.com/edition.php?id=284), so I will make a generic link to go after any Linux Mint Links, I am doing this whole project using Linux Mint, so I want to make the Instructions go with what I am doing and how I am doing it, and that only applies to Linux, and what version does not matter to me, I have used many over the years, if you have something Different see the Generic Link
 
 First, we need to install KiCad, and do not worry if you do not know how to use it, I will post links to a very good series from Digi-Key if your OS does not have KiCad as an option, see the links for Digi-Key after below
