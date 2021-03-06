@@ -37,8 +37,8 @@ Sensors onboard
 ## OS
 There are too many versions of Linux and what I want to use does not matter, so I want to make the Instructions go with what I am doing and how I am doing it, and that only applies to Linux, and what version does not matter to me, I have used many over the years.
 
-*[Arch Linux Manjaro Cinnamon](https://manjaro.org/download/#cinnamon)
-*[Linux Mint](https://www.linuxmint.com/edition.php?id=284)
+* [Arch Linux Manjaro Cinnamon](https://manjaro.org/download/#cinnamon)
+* [Linux Mint](https://www.linuxmint.com/edition.php?id=284)
 
 ## CAD
 First, we need to install KiCad, and do not worry if you do not know how to use it, I will post links to a very good series from Digi-Key if your OS does not have KiCad as an option, see the links for Digi-Key after below
