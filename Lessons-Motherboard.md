@@ -54,6 +54,6 @@ Digi-Key makes it as easy as 1, 2, 3, setup using Nightly Development Builds if 
 
 ## Update
 I have the above boards, the next board I need is the [STM32 MPU STM32MP157A-DK1](https://estore.st.com/en/stm32mp157a-dk1-cpn.html)
-![STM32MP157A]()
+![STM32MP157F-DK2]()
 
 
