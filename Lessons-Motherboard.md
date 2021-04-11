@@ -57,4 +57,7 @@ I have the above boards, the next board I need is the [STM32 MPU STM32MP157F-DK2
 
 ![STM32MP157F-DK2](https://github.com/Light-Wizzard/Remote-Sensors/blob/main/images/STM32MP157F-DK2.png)
 
+# Case or Briefcase
+I am going to order this case for this project, the [Specs](https://nanuk.s3.amazonaws.com/specs/specsheet_920.pdf) are good for Waterproof, tested at 3 feet, and crushproof, it comes in 8 colors, and is TSA approved carry on, you can find it on [Amazon](https://www.amazon.com/gp/product/B0045D2REA/ref=ox_sc_act_title_3), also watch the video on it.
 
+![breifcase](https://github.com/Light-Wizzard/Remote-Sensors/blob/main/images/breifcase.png)
